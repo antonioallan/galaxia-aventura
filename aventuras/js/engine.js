@@ -414,7 +414,7 @@ function bestVoice(){
 if(window.speechSynthesis)speechSynthesis.getVoices();
 let _sp=0;
 function speak(){
- try{const t=$('narr').innerText.replace(/\p{Extended_Pictographic}|️|‍/gu,'');
+ try{const t=$('narr').innerText.toLowerCase().replace(/\p{Extended_Pictographic}|️|‍/gu,'');
   speechSynthesis.cancel();const id=++_sp,v=bestVoice();
   const parts=t.split(/\n+|(?<=[.!?…])\s+/).map(s=>s.trim()).filter(Boolean);
   const next=i=>{if(id!==_sp||i>=parts.length)return;

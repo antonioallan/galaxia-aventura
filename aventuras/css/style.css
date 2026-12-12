@@ -1,6 +1,6 @@
 :root{--ink:#3b2a4a;--pri:#7b5cff;--ok:#2fb36d;--bad:#ff6b6b;--gold:#ffb703}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;font-family:'Baloo 2',system-ui,sans-serif;background:linear-gradient(180deg,#ffe9f3,#e8f4ff 60%,#eafff1);color:var(--ink);min-height:100vh}
+body{margin:0;text-transform:uppercase;font-family:'Baloo 2',system-ui,sans-serif;background:linear-gradient(180deg,#ffe9f3,#e8f4ff 60%,#eafff1);color:var(--ink);min-height:100vh}
 .wrap{max-width:560px;margin:0 auto;padding:14px 14px 48px}
 .hud{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:18px;padding:8px 14px;box-shadow:0 3px 0 #0001;font-size:20px;font-weight:700}
 .hud .hearts{letter-spacing:1px}
@@ -233,3 +233,5 @@ body{margin:0;font-family:'Baloo 2',system-ui,sans-serif;background:linear-gradi
 .zerar{text-align:center;margin-top:18px}
 .zerar .adjlink{font-size:13px;opacity:.4}
 .gal .zerar .adjlink{color:#fff}
+
+button,input,textarea,select,svg text{text-transform:uppercase}
